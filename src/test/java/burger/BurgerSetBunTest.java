@@ -1,4 +1,4 @@
-package BurgerTests;
+package burger;
 
 import org.junit.Test;
 

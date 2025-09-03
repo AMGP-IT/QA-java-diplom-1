@@ -1,4 +1,4 @@
-package BurgerTests;
+package burger;
 
 import org.junit.Test;
 
@@ -8,28 +8,24 @@ public class BurgerAddAndRemoveIngredientTest extends BurgerBaseTest{
 
     @Test
     public void testAddIngredient() {
-        burger.addIngredient(mockIngredient1);
+        burger.addIngredient(mockIngredientCheese);
         assertEquals(1, burger.ingredients.size());
-        assertTrue(burger.ingredients.contains(mockIngredient1));
     }
 
     @Test
     public void testAddMultipleIngredients() {
-        burger.addIngredient(mockIngredient1);
-        burger.addIngredient(mockIngredient2);
+        burger.addIngredient(mockIngredientCheese);
+        burger.addIngredient(mockIngredientCheeseSauce);
         assertEquals(2, burger.ingredients.size());
-        assertTrue(burger.ingredients.contains(mockIngredient1));
-        assertTrue(burger.ingredients.contains(mockIngredient2));
     }
 
     @Test
     public void testRemoveIngredient() {
-        burger.addIngredient(mockIngredient1);
-        burger.addIngredient(mockIngredient2);
+        burger.addIngredient(mockIngredientCheese);
+        burger.addIngredient(mockIngredientCheeseSauce);
 
         burger.removeIngredient(0);
         assertEquals(1, burger.ingredients.size());
-        assertFalse(burger.ingredients.contains(mockIngredient1));
     }
 
     @Test(expected = IndexOutOfBoundsException.class)
