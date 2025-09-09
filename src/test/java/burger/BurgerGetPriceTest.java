@@ -17,7 +17,7 @@ public class BurgerGetPriceTest extends BurgerBaseTest{
         this.expectedPrice = expectedPrice;
     }
 
-    @Parameterized.Parameters(name = "Тестовые данные: список - {0.S}, цена - {1}")
+    @Parameterized.Parameters(name = "Тестовые данные: список - {0}, цена - {1}")
     public static Object[][] getTextData() {
         return new Object[][] {
                 {new String[0], 100.0f},
