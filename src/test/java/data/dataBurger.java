@@ -1,4 +1,4 @@
-package dataTest;
+package data;
 
 public class dataBurger {
     public static final String BUN_NAME = "Булочка";

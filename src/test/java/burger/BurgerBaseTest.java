@@ -6,7 +6,7 @@ import org.mockito.Mock;
 import org.mockito.MockitoAnnotations;
 import praktikum.*;
 
-import static dataTest.dataBurger.*;
+import static data.dataBurger.*;
 import static org.mockito.Mockito.*;
 
 public class BurgerBaseTest {
